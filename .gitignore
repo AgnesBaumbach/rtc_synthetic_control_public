@@ -1,0 +1,27 @@
+# macOS
+.DS_Store
+
+# R
+.Rhistory
+.RData
+.RDataTmp*
+.Rproj.user/
+
+# LaTeX
+*.aux
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+
+# Data
+Data/
+
+# Output
+Output/
+
+# Backup
+Backup/
+
